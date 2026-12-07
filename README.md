@@ -1,6 +1,6 @@
 # Przychodnia
 
-System do obsługi przychodni 
+System do obsługi przychodni - projekt na przedmiot Projekt.
 
 ## Skład grupy
 
@@ -19,6 +19,21 @@ Dokumentacja jest w folderze `docs`:
 - [Architektura](docs/05-architektura.md)
 - [Stos technologiczny](docs/06-stos-technologiczny.md)
 
-Diagramy są w `docs/diagramy` w formacie .drawio (app.diagrams.net) i jako PNG.
+Diagramy są w `docs/diagramy` w formacie .drawio (można je otworzyć na app.diagrams.net) i jako PNG.
+
+## Etap 2
+
+Wybrany wzorzec: **Stan (State)** do obsługi statusów wizyty.
+
+- [Uzasadnienie wyboru wzorca](docs/07-wzorzec-projektowy.md)
+- [Diagram klas](docs/08-diagram-klas.md)
+- Kod: `src/main/java/pl/przychodnia/wizyty`
+- Demo: `src/main/java/pl/przychodnia/demo/DemoWizyty.java`
+
+Uruchomienie demo (Java 21, Maven):
+
+```
+mvn compile exec:java
+```
 
 Zmiany wrzucamy tylko przez pull requesty, każdy PR musi zatwierdzić ktoś inny z grupy.
