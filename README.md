@@ -36,4 +36,18 @@ Uruchomienie demo (Java 21, Maven):
 mvn compile exec:java
 ```
 
+## Etap 3
+
+Testy jednostkowe, TDD, test funkcjonalny i dokumentacja kodu.
+
+- [Opis testów i dokumentacji](docs/09-testy-i-dokumentacja.md)
+- Testy: `src/test/java`
+- Dokumentacja Javadoc: `docs/javadoc/index.html`
+
+Uruchomienie testów:
+
+```
+mvn test
+```
+
 Zmiany wrzucamy tylko przez pull requesty, każdy PR musi zatwierdzić ktoś inny z grupy.
