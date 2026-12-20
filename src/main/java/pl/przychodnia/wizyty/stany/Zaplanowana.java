@@ -6,10 +6,22 @@ import pl.przychodnia.wizyty.Wizyta;
 import java.time.Duration;
 import java.time.LocalDateTime;
 
+/**
+ * Stan początkowy - pacjent jest zapisany na wizytę.
+ * <p>
+ * Z tego stanu można przejść do {@link PacjentPrzybyl}, {@link Odwolana} albo {@link Nieodbyta}.
+ */
 public class Zaplanowana extends StanBazowy {
 
+    /** Najpóźniej tyle czasu przed wizytą można ją odwołać. */
     public static final Duration MIN_CZAS_NA_ODWOLANIE = Duration.ofHours(2);
+
+    /** Po tylu minutach od godziny wizyty można oznaczyć nieobecność. */
     public static final Duration CZAS_NA_SPOZNIENIE = Duration.ofMinutes(15);
+
+    /** Tworzy stan zaplanowany. */
+    public Zaplanowana() {
+    }
 
     @Override
     public void potwierdzPrzybycie(Wizyta wizyta) {

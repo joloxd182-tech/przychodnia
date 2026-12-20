@@ -6,7 +6,17 @@ import pl.przychodnia.wizyty.Wizyta;
 
 import java.time.LocalDateTime;
 
+/**
+ * Wspólna klasa bazowa dla stanów wizyty.
+ * <p>
+ * Domyślnie każda operacja rzuca {@link NiedozwolonaOperacjaException}.
+ * Konkretne stany nadpisują tylko te operacje, które są w nich dozwolone.
+ */
 public abstract class StanBazowy implements StanWizyty {
+
+    /** Tworzy stan. */
+    protected StanBazowy() {
+    }
 
     @Override
     public void potwierdzPrzybycie(Wizyta wizyta) {
@@ -33,6 +43,12 @@ public abstract class StanBazowy implements StanWizyty {
         return false;
     }
 
+    /**
+     * Tworzy wyjątek z komunikatem o niedozwolonej operacji.
+     *
+     * @param operacja nazwa operacji, np. "odwołać"
+     * @return wyjątek do rzucenia
+     */
     protected NiedozwolonaOperacjaException blad(String operacja) {
         return new NiedozwolonaOperacjaException(
                 "Nie można " + operacja + " - wizyta ma status: " + nazwa());

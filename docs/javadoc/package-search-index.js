@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"pl.przychodnia.demo"},{"l":"pl.przychodnia.pacjenci"},{"l":"pl.przychodnia.rezerwacje"},{"l":"pl.przychodnia.wizyty"},{"l":"pl.przychodnia.wizyty.stany"}];updateSearchResults();

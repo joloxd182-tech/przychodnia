@@ -5,8 +5,20 @@ import pl.przychodnia.wizyty.Wizyta;
 
 import java.time.LocalDateTime;
 
+/**
+ * Krótkie demo działania wzorca Stan na wizytach.
+ * Jako jedyna klasa wypisuje coś na konsolę.
+ */
 public class DemoWizyty {
 
+    private DemoWizyty() {
+    }
+
+    /**
+     * Uruchamia kilka scenariuszy wizyt i wypisuje wyniki.
+     *
+     * @param args nieużywane
+     */
     public static void main(String[] args) {
         LocalDateTime termin = LocalDateTime.of(2026, 12, 15, 10, 0);
 
